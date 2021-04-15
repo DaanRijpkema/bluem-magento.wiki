@@ -1,10 +1,9 @@
 ![Bluem](https://bluem.nl/img/BluemAboutIcon.svg)
 Bluem is an independent Dutch payment and identlty specialist based in Amersfoort and Sofia, which has developed its viamijnbank cloud platform for handling online payments, emandates, identification services, digital signatures and IBAN name checks. Through our software, companies send high volumes of payment requests, bills are paid faster and direct debit mandates are issued digitally.
 
-## Description
-_ Notice_: This is the developer repository for the Bluem Magento2 module. The stable, production-ready version of the module will be available from the Magento2 directory later. Use this repository to get insight and possibly contribute to the development of this module. A subset of this documentation will be available as end-user documentation in the future as well.
+This Magento2 module is an integration that connects your website to Bluem's eMandate, ePayments and iDIN Identity services.
 
-This module is an integration that connects your website to Bluem's eMandate, ePayments and iDIN Identity services.
+_ Notice_: This is the developer repository for the Bluem Magento2 module. The stable, production-ready version of the module will be available from the Magento2 directory later. Use this repository to get insight and possibly contribute to the development of this module. A subset of this documentation will be available as end-user documentation in the future as well.
 
 Concretely, the module delivers:
 
