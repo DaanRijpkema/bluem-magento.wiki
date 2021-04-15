@@ -1,3 +1,6 @@
+![Bluem](https://bluem.nl/img/BluemAboutIcon.svg)
+
+
 ## Description
 _ Notice_: This is the developer repository for the Bluem Magento2 module. The stable, production-ready version of the module will be available from the Magento2 directory later. Use this repository to get insight and possibly contribute to the development of this module. A subset of this documentation will be available as end-user documentation in the future as well.
 
